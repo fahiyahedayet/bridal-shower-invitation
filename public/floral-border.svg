@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 750">
+<defs>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5dce0"/><stop offset="1" stop-color="#e7b6c2"/></linearGradient>
+ <g id="flower" stroke="#b77f8d" stroke-width="1.1" fill="#f2cbd2">
+  <ellipse cx="0" cy="-7" rx="5" ry="8"/><ellipse cx="7" cy="-2" rx="5" ry="8" transform="rotate(55 7 -2)"/>
+  <ellipse cx="4" cy="6" rx="5" ry="8" transform="rotate(125 4 6)"/><ellipse cx="-5" cy="5" rx="5" ry="8" transform="rotate(205 -5 5)"/>
+  <ellipse cx="-7" cy="-3" rx="5" ry="8" transform="rotate(300 -7 -3)"/><circle r="3" fill="#d9a56c" stroke="none"/>
+ </g>
+ <g id="leaf" stroke="#778363" stroke-width="1" fill="#b5bd91">
+  <path d="M0 0 C-13 -17 -11 -28 2 -30 C13 -19 11 -8 0 0Z"/>
+  <path d="M0 0 Q-2 -15 2 -28" fill="none" stroke="#8b956f" stroke-width=".8"/>
+ </g>
+</defs>
+<!-- soft double oval -->
+<ellipse cx="250" cy="375" rx="207" ry="315" fill="none" stroke="#f1d2d8" stroke-width="4" opacity=".7"/>
+<ellipse cx="250" cy="375" rx="199" ry="307" fill="none" stroke="#fff" stroke-width="2" opacity=".9"/>
+<!-- upper botanical arches -->
+<g fill="none" stroke="#87916f" stroke-width="2.1" stroke-linecap="round">
+ <path d="M45 260 C70 130 150 65 250 65 C350 65 430 130 455 260"/>
+ <path d="M70 220 C110 145 165 125 250 125 C335 125 390 145 430 220"/>
+ <path d="M250 63 C220 25 195 22 180 43 C166 63 185 91 220 108"/>
+ <path d="M250 63 C280 25 305 22 320 43 C334 63 315 91 280 108"/>
+ <!-- lower arches -->
+ <path d="M45 490 C72 620 150 685 250 685 C350 685 428 620 455 490"/>
+ <path d="M70 530 C110 605 165 625 250 625 C335 625 390 605 430 530"/>
+</g>
+<!-- leaves along upper and lower vines -->
+<g>
+ <use href="#leaf" transform="translate(68 205) rotate(-58) scale(.8)"/><use href="#leaf" transform="translate(95 165) rotate(-35) scale(.8)"/>
+ <use href="#leaf" transform="translate(133 128) rotate(-45) scale(.75)"/><use href="#leaf" transform="translate(174 102) rotate(-55) scale(.8)"/>
+ <use href="#leaf" transform="translate(212 83) rotate(-30) scale(.7)"/><use href="#leaf" transform="translate(432 205) rotate(58) scale(.8)"/>
+ <use href="#leaf" transform="translate(405 165) rotate(35) scale(.8)"/><use href="#leaf" transform="translate(367 128) rotate(45) scale(.75)"/>
+ <use href="#leaf" transform="translate(326 102) rotate(55) scale(.8)"/><use href="#leaf" transform="translate(288 83) rotate(30) scale(.7)"/>
+ <use href="#leaf" transform="translate(68 545) rotate(-125) scale(.8)"/><use href="#leaf" transform="translate(100 590) rotate(-145) scale(.8)"/>
+ <use href="#leaf" transform="translate(145 630) rotate(-125) scale(.75)"/><use href="#leaf" transform="translate(190 657) rotate(-115) scale(.8)"/>
+ <use href="#leaf" transform="translate(432 545) rotate(125) scale(.8)"/><use href="#leaf" transform="translate(400 590) rotate(145) scale(.8)"/>
+ <use href="#leaf" transform="translate(355 630) rotate(125) scale(.75)"/><use href="#leaf" transform="translate(310 657) rotate(115) scale(.8)"/>
+</g>
+<!-- flowers -->
+<g>
+ <use href="#flower" transform="translate(112 145) scale(1.1)"/><use href="#flower" transform="translate(388 145) scale(1.1)"/>
+ <use href="#flower" transform="translate(65 260) scale(1.2)"/><use href="#flower" transform="translate(435 260) scale(1.2)"/>
+ <use href="#flower" transform="translate(250 70) scale(1.3)"/><use href="#flower" transform="translate(215 92) scale(.75)"/><use href="#flower" transform="translate(285 92) scale(.75)"/>
+ <use href="#flower" transform="translate(112 605) scale(1.1)"/><use href="#flower" transform="translate(388 605) scale(1.1)"/>
+ <use href="#flower" transform="translate(250 680) scale(1.3)"/><use href="#flower" transform="translate(65 490) scale(1.1)"/><use href="#flower" transform="translate(435 490) scale(1.1)"/>
+</g>
+<!-- bow -->
+<g transform="translate(250 57)" fill="#f0cbd3" stroke="#bd8d9a" stroke-width="1.4">
+ <path d="M0 0 C-38 -42 -75 -26 -53 1 C-37 17 -13 12 0 0Z"/><path d="M0 0 C38 -42 75 -26 53 1 C37 17 13 12 0 0Z"/>
+ <path d="M-3 1 C-26 25 -39 50 -45 68 C-16 55 -4 29 2 5Z"/><path d="M3 1 C26 25 39 50 45 68 C16 55 4 29 -2 5Z"/>
+ <circle r="7" fill="#dfabb9"/>
+</g>
+<!-- side ribbon accents -->
+<g fill="none" stroke="#e3b5c0" stroke-width="2.3">
+ <path d="M65 340 C22 315 28 285 52 285 C72 285 76 316 65 340 C88 318 111 319 107 340 C104 358 82 358 65 340Z"/>
+ <path d="M435 410 C478 385 472 355 448 355 C428 355 424 386 435 410 C412 388 389 389 393 410 C396 428 418 428 435 410Z"/>
+</g>
+</svg>
