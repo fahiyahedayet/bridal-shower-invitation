@@ -8,9 +8,10 @@ const invitation = {
   eventTitle: "Bridal Shower",
   theme: "Love, Laughter & happily ever after",
   dressCode: "Desi Barbie Chic",
-  date: "SATURDAY, 16 MAY",
-  time: "AT 12:00 PM",
+  date: "Wednesday, 16 December",
+  time: "AT 10:00 AM",
   venue: "At our bride-to-be's home",
+   
 
 };
 
@@ -90,7 +91,8 @@ export default function Home() {
                 <p>{invitation.dressCode}</p>
               </div>
               <div className="event-date">{invitation.date}<br />{invitation.time}</div>
-              <div className="location">{invitation.venue}<br />{invitation.address}</div>
+              <div className="event-venue">{invitation.venue}</div>
+              
              
               <div className="bottom-flourish" aria-hidden="true">❀　♡　❀</div>
             </div>
